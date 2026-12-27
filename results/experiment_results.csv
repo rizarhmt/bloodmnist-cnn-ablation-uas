@@ -1,0 +1,5 @@
+Model,Total Params,Train Time (s),Best Epoch,Best Val Loss,Final Train Loss,Final Val Loss,Test Accuracy,Macro Precision,Macro Recall,Macro F1
+Baseline_MLP,302216,23.94,23,0.6262,0.9151,0.6354,0.7662,0.7723,0.7055,0.7177
+Proposed_CNN,111688,73.77,20,0.2277,0.0631,0.3486,0.9278,0.9324,0.9099,0.9179
+Var1_Shallow_CNN,29128,39.91,22,0.2187,0.1881,0.2835,0.9126,0.8992,0.9142,0.9003
+Var2_Separable_CNN,29891,54.2,25,0.2062,0.1345,0.2062,0.929,0.9339,0.908,0.9186

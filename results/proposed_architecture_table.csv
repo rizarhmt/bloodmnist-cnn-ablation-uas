@@ -1,0 +1,15 @@
+Layer Name,Layer Type,Output Shape,Activation,Parameters
+conv2d_1,Conv2D,"(None, 28, 28, 32)",relu,896
+bn_1,BatchNormalization,"(None, 28, 28, 32)",-,128
+maxpool_1,MaxPooling2D,"(None, 14, 14, 32)",-,0
+conv2d_2,Conv2D,"(None, 14, 14, 64)",relu,18496
+bn_2,BatchNormalization,"(None, 14, 14, 64)",-,256
+maxpool_2,MaxPooling2D,"(None, 7, 7, 64)",-,0
+conv2d_3,Conv2D,"(None, 7, 7, 128)",relu,73856
+bn_3,BatchNormalization,"(None, 7, 7, 128)",-,512
+maxpool_3,MaxPooling2D,"(None, 3, 3, 128)",-,0
+global_avg_pool,GlobalAveragePooling2D,"(None, 128)",-,0
+dropout_1,Dropout,"(None, 128)",-,0
+dense_1,Dense,"(None, 128)",relu,16512
+dropout_2,Dropout,"(None, 128)",-,0
+output,Dense,"(None, 8)",softmax,1032

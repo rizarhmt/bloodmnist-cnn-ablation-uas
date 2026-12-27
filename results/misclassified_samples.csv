@@ -1,0 +1,11 @@
+Test Index,True Label,Predicted Label,Pred Confidence (%),True Class Prob (%)
+3126,neutrophil,eosinophil,100.0,0.0
+1543,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",monocyte,100.0,0.0
+350,neutrophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",100.0,0.0
+2908,erythroblast,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",99.98,0.01
+1130,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",erythroblast,99.89,0.11
+2721,basophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",99.89,0.01
+1349,monocyte,erythroblast,99.79,0.01
+2460,erythroblast,platelet,99.68,0.15
+1750,monocyte,lymphocyte,99.56,0.0
+2649,monocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",99.38,0.46

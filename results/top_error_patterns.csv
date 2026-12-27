@@ -1,0 +1,11 @@
+True Label,Predicted As,Count
+basophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",54
+monocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",37
+neutrophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",34
+"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",monocyte,30
+lymphocyte,erythroblast,15
+lymphocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",10
+"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",erythroblast,9
+"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",neutrophil,7
+erythroblast,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",6
+"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",lymphocyte,5
