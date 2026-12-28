@@ -3,7 +3,7 @@
 Repositori ini berisi kode sumber, konfigurasi eksperimen, hasil evaluasi, dan catatan penelitian untuk proyek riset UAS Mata Kuliah Deep Learning (Kelas 7 INF A-B, 2026–2027).
 
 - **Peneliti:** Muhamad Riza Rahmatullah (231730025)
-- **Arsip Zenodo (DOI):** Pending Zenodo DOI reservation
+- **Arsip Zenodo (DOI):** https://doi.org/10.5281/zenodo.25700023
 - **Lisensi:** MIT License
 
 ---
